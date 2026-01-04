@@ -2,7 +2,7 @@
 
 **HydroGraph** is a prototype, hackathon-ready system that fuses open GIS layers, rainfall time-series, drainage topology and citizen signals to map and predict water-logging hotspots in Delhi at ward/road/underpass granularity. The project implements a pragmatic MVP (XGBoost) and a roadmap to a physics-guided Graph Neural Network (GNN) on a drainage/terrain graph.  
 
-> This README was prepared to match our Hack4Delhi pitch slides. See slides for the official pitch deck. :contentReference[oaicite:0]{index=0}
+
 
 ---
 
@@ -13,17 +13,13 @@
 - [Architecture](#architecture)  
 - [Datasets & data sources](#datasets--data-sources)  
 - [Models & approach](#models--approach)  
-- [Quickstart (MVP demo)](#quickstart-mvp-demo)  
-- [Repository structure](#repository-structure)  
-- [How to contribute](#how-to-contribute)  
-- [License & Contact](#license--contact)
 
 ---
 
 ## Problem statement
 Delhi faces recurring monsoon water-logging that disrupts traffic, delays emergency response and damages roads. Data exists but is fragmented (rainfall, drains, terrain, complaints, pump logs). Authorities lack a unified ward-level view of chronic hotspots, today’s risk and preparedness gaps.
 
-(See the slide deck for the pitch — referenced above.) :contentReference[oaicite:1]{index=1}
+
 
 ---
 
@@ -48,7 +44,7 @@ Delhi faces recurring monsoon water-logging that disrupts traffic, delays emerge
 
 ---
 
-## Architecture (short)
+## Architecture
 - **Ingest & QA**: ETL, geo-validation, privacy checks  
 - **Geo Feature Store**: PostGIS + time-series tiles + hotspot knowledge graph  
 - **Models**: XGBoost (MVP), GNN (upgrade)  
@@ -57,8 +53,8 @@ Delhi faces recurring monsoon water-logging that disrupts traffic, delays emerge
 
 ---
 
-## Datasets & data sources (recommended)
-> Use open / hackathon-friendly sources. Replace placeholders with local cached copies or subsetted extracts for demo.
+## Datasets & data sources
+
 
 - Ward boundaries: Delhi Ward Boundary (ArcGIS / OpenCity)  
 - Roads & drains: OpenStreetMap (drain network extraction)  
@@ -83,10 +79,4 @@ Delhi faces recurring monsoon water-logging that disrupts traffic, delays emerge
 
 ---
 
-## Quickstart (MVP demo)
-> These are example steps for a local demo. Adapt env vars as needed.
 
-1. Clone
-```bash
-git clone https://github.com/ieee-nsut/delhi-waterlogging-hotspots.git
-cd delhi-waterlogging-hotspots
